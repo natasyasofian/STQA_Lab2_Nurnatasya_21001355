@@ -1,11 +1,10 @@
 # LAB 3 – White-Box Testing
 
 ## Student Information
-- Name:
-- Matric Number:
+- Name:NURNATASYA BINTI MOHD SOFIAN
+- Matric Number:21001355
 - Course: Information Technology
 - Subject: Software Testing and Quality Assurance
-- Submission Type: Individual
 
 ## 1. Objective
 
