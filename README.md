@@ -1,0 +1,1 @@
+# STQA-Lab3-WhiteBox-Testing
