@@ -13,9 +13,6 @@ getTicketPrice() method using white-box testing.
 
 ## 2. Decision Analysis
 
-
-## 2. Decision Analysis
-
 The getTicketPrice() method contains four decision statements.
 Each decision has two possible outcomes: True and False.
 
